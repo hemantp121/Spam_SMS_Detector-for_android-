@@ -183,6 +183,4 @@ proposed change before submitting a pull request.
 
 ## License
 
-No license file was included with the supplied project files. Add a
-`LICENSE` file and update this section if you intend to distribute the
-project as open source.
+MIT license
